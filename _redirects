@@ -32,3 +32,6 @@
 /dm                                 /DM/index.html               200
 /dm/                                /DM/index.html               200
 /dm/*                               /DM/index.html               200
+/canteen                            /canteen/index.html          200
+/canteen/                           /canteen/index.html          200
+/canteen/*                          /canteen/index.html          200

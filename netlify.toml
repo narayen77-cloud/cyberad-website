@@ -111,3 +111,13 @@
   from = "/dm/*"
   to = "/DM/index.html"
   status = 200
+
+[[redirects]]
+  from = "/canteen"
+  to = "/canteen/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/canteen/*"
+  to = "/canteen/index.html"
+  status = 200
